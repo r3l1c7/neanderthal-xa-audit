@@ -12,6 +12,16 @@ This check uses only the Python standard library. It sums the covered and access
 
 The same command recalculates the eight printed simulation estimates and the 0.418 private-homozygote add-back from the simulation block measurements. It pools the three primary fossil models, uses the half-sibling pedigree for Altai and uses the same autosomal measurements in both pulse scenarios. It also checks the SHA-256 digests of the two window datasets, density ratios and paired contrasts against the manifests produced during analysis. [Simulation methods](audit2/tiebreaker/simulation/methods.md) · [Block measurements](audit2/tiebreaker/simulation/all-block-results.tsv.gz) · [Empirical manifest](audit2/tiebreaker/density/verification.json) · [Simulation manifest](audit2/tiebreaker/simulation/validation.json)
 
+## ESN, MSL and YRI subgroup
+
+With NumPy and pandas installed, run
+
+```sh
+python audit2/publication/subpanel_sensitivity.py
+```
+
+This checks every 73-woman reference window used in the subgroup analysis against the full-cohort archive. It then recalculates the six comparisons and their paired 95% intervals from the 43-woman window counts, using 10,000 genomic-window draws with seed 779119. The script also checks the printed subgroup table. Its optional `--from-calls` argument takes the path to the original audit2 research input directory and regenerates the aggregate measurements from the individual tract calls and cohort manifest. [Window counts](audit2/publication/subpanel-windows.tsv.gz) · [Ratios and paired intervals](audit2/publication/subpanel-ratios.tsv)
+
 ## Tables 2 and S1
 
 With Python 3.10 or later and the packages `numpy` and `requests` available, run

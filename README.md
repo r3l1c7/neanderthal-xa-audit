@@ -19,7 +19,7 @@ Each mixed-SNP draw added exactly as many sites as the transversion-only arm: **
 | 50 kb | Chagyrskaya | 1.321 | 1.760 | 1.642 | 1.660 | 1.747 | 1.681 |
 | 50 kb | Vindija | 1.474 | 1.836 | 1.766 | 1.810 | 1.781 | 1.741 |
 
-**Draw 01 minus transversions only.** Paired changes in X:A and their 95% genomic-window intervals.
+**Draw 01 minus transversions only.** Paired changes use unrounded X:A ratios and their 95% genomic-window intervals.
 
 | Fossil | Effective 0.05 cM | 50 kb |
 |---|---:|---:|
@@ -42,6 +42,21 @@ All six paired reductions had 95% intervals below zero. At 50 kb, all three rest
 Adding only sites absent from the **actual deposited catalog** gave effective-cutoff ratios of **0.829, 0.712 and 0.842**. Some reconstructed tract spans covered long exclusions. Clipping the numerator to the same accessible bases as the denominator gave **0.830, 0.667 and 0.803** for the full restoration. These are two separate sensitivity checks. [Deposited sites and masks](https://doi.org/10.5281/zenodo.17944925)
 
 Each added SNP passed both the strict 1000 Genomes accessibility mask and the specimen’s filter. The fossil carried a polarized alternate at depth ≥10 and genotype quality ≥30. All 73 NYGC women had a positive diploid 0/0 call at depth ≥10 and genotype quality ≥20. “Private” means absent in this observed cohort. Original NYGC GATK gVCFs independently corroborated the DRAGEN calls at four restored Altai sites, two each on chr22 and X, for **292/292 person-site confirmations**. The check covers four loci. [Modern WGS and DRAGEN release](https://registry.opendata.aws/ilmn-dragen-1kgp/)
+
+## What changed in the 43-woman subgroup?
+
+The same tract calls were re-aggregated in the 15 ESN, 14 MSL and 14 YRI women from the NYGC cohort. Each comparison uses the same 43 women and requires support from at least two of them. Site discovery and genotype scoring used the full 73-woman cohort.
+
+| Cutoff | Fossil | Original X:A | Restored X:A [95% interval] | Paired change [95% interval] |
+|---|---|---:|---:|---:|
+| Effective 0.05 cM | Altai | 1.213 | 0.902 [0.501, 1.353] | −0.310 [−0.583, −0.039] |
+| Effective 0.05 cM | Chagyrskaya | 1.220 | 0.669 [0.380, 0.998] | −0.552 [−0.838, −0.323] |
+| Effective 0.05 cM | Vindija | 1.356 | 0.813 [0.530, 1.109] | −0.543 [−0.785, −0.309] |
+| 50 kb | Altai | 1.720 | 1.415 [1.005, 1.869] | −0.305 [−0.513, −0.091] |
+| 50 kb | Chagyrskaya | 1.715 | 1.178 [0.814, 1.595] | −0.537 [−0.857, −0.243] |
+| 50 kb | Vindija | 1.867 | 1.397 [1.029, 1.847] | −0.470 [−0.870, −0.067] |
+
+All six paired intervals for the change lie below zero. At effective 0.05 cM, the restored Altai interval (0.501–1.353) includes 4/3. This exploratory analysis measures sensitivity to cohort composition. The 43 women overlap the full cohort, and individual Eurasian ancestry was unmeasured. Differences use unrounded ratios. [Subgroup measurements and methods](audit2/publication/cohort-and-figure-response.md)
 
 ## Known-truth and same-person controls
 
@@ -67,13 +82,13 @@ The discriminating comparison would use the **same eligible WGS women** at depos
 | Item | Verified observation | What it establishes |
 |---|---|---|
 | Forward 6:1 reproductive model | With rows and columns ordered resident, hybrid, the successful-pair weights are proportional to `[[7, 2], [12, 7]] = [[7, 12], [12, 42]] × diag(1, 1/6)`. The left factor `[[7, 12], [12, 42]]` is symmetric and varies by pairing type. | Sixfold lower hybrid-male reproductive success gives identical successful-pair probabilities in this parameterization. Partial hybrid-male subfertility is one possible post-mating reproductive asymmetry, directly relevant to Table 1. Historical fertility remains unmeasured. With fixed reproductive contributions, 6:1 female-to-male founder donor fractions and equal sex-group sizes give 26/21 ≈ 1.2381. |
-| Reverse branch, Fig. S3A | The released branch gives one mixed pairing a 1/2 acceptance probability where an exclusive branch gives 1/7. Over 2,500 generation-14 replicates, the mean changed from 0.5513 to **0.2146**. | Correcting the branch strengthens simulated reverse depletion. |
+| Reverse branch, Fig. S3A | The released branch gives one mixed pairing a 1/2 acceptance probability where an exclusive branch gives 1/7. Over 2,500 generation-14 replicates, the mean changed from 0.5513 to **0.2146**. | Correcting the branch strengthens simulated depletion of Neanderthal ancestry in modern humans. Fig. 1 estimates modern-human ancestry in Neanderthals. The branch repair leaves the forward model and its factorization unchanged. |
 | Perturbation, Fig. S2B | Under nonzero perturbation, an expected diploid copy count of two can produce at most one. With one explicit ploidy-normalized repair, the forward mean changed from 1.3904 to 1.4791. | The published bands agree with the saved notebook output. Original cached arrays would be needed to establish exact plot provenance. |
 | Simulation inputs | Supplement p. 2 describes 500,000 individuals per sex and 3% initial ancestry. The released primary code and Fig. S2A caption use 2,500 per sex and 5%. | A 200-fold population-size discrepancy and a separate 3% versus 5% discrepancy. |
 | Missing-length estimator | The 2023 script uses a partial first moment where the number of missing tracts requires a conditional mean. For exponential rate r and threshold t, the latter divides by 1 − exp(−rt). | The upstream short-tract calculation changes. Propagation into the 2026 X:A ratios remains unestablished. |
 | Tables 2 and S1 | Assuming common weights and Combined = union, 73/312 tested hg19 track combinations were feasible in all fossils within rounding on the published specimen masks. All 73 required >1× enrichment on multiply annotated bases and 71/73 required >2× in Chagyrskaya. | These are conditional lower bounds. The exact feature BED files, pooling rules and table-generation code would identify the relevant design. |
 
-[2026 supplement](https://pmc.ncbi.nlm.nih.gov/articles/PMC13345703/#SD1) · [Tagged simulation release](https://doi.org/10.5281/zenodo.18601188) · [Harris et al. and upstream estimator](https://pmc.ncbi.nlm.nih.gov/articles/PMC10841429/)
+[2026 supplement](https://pmc.ncbi.nlm.nih.gov/articles/PMC13345703/#SD1) · [Simulation concept DOI](https://doi.org/10.5281/zenodo.17944779) · [Tagged simulation release](https://doi.org/10.5281/zenodo.18601188) · [Harris et al. and upstream estimator](https://pmc.ncbi.nlm.nih.gov/articles/PMC10841429/)
 
 ## Data and verification
 
@@ -81,3 +96,7 @@ The discriminating comparison would use the **same eligible WGS women** at depos
 - **Initial restoration and known truth:** [paired empirical ratios](audit2/tiebreaker/restoration/paired-ratios.tsv), [clipped estimates](audit2/tiebreaker/restoration/mask-clipped-ratios.tsv), [simulation results](audit2/tiebreaker/simulation/results.md) and [native single-site scores](audit2/tiebreaker/native-mechanism-lods.tsv).
 - **Additional checks:** [SGDP site contrast](audit2/followup/site-selection-contrasts.tsv), [model and code checks](audit2/publication/secondary-evidence.txt), and [annotation overlap certificates](audit2/annotations/strict-overlap-certificates.tsv).
 - **Verification:** [recalculate the reported ratios](VERIFY.md).
+
+## Question for the authors
+
+In the same eligible sequenced women from the !Xoo, Ju|’hoansi and Chabu populations, does the X:A excess persist when the analysis moves from deposited markers to all callable sites, including fossil-private homozygotes, at each tract cutoff? A precise result above 4/3 would support the paper’s empirical interpretation. A comparable decline would extend the ascertainment finding to the study populations. Wide intervals would leave the magnitude unresolved. [Original-population WGS collection, phs003096](https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs003096.v1.p1)

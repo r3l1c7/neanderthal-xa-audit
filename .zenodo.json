@@ -1,0 +1,18 @@
+{
+  "title": "Marker ascertainment, genetic-length thresholds, and model identifiability in Platt, Harris, and Tishkoff (Science, 2026)",
+  "version": "1.0.0",
+  "creators": [
+    { "name": "r3l1c7" }
+  ],
+  "description": "<p>Computational audit of the estimated X-to-autosome ratio of modern-human ancestry in Neanderthals. The archive contains a Markdown report, aggregate measurements, analysis scripts and verification commands. It covers marker discovery in known-truth simulations, tract-length and marker-density controls in 73 sequenced NYGC women, an exploratory 43-woman subgroup, and model and annotation checks. The empirical analyses use cohorts distinct from the original array participants.</p><p>AI assistance: OpenAI Codex was used to write and run analysis and verification code, calculate and check results, and draft the report. Google Gemini suggested sensitivity checks and wording. The repository identifies upstream data and software separately.</p>",
+  "license": "cc-by-4.0",
+  "upload_type": "software",
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "10.1126/science.aea6774",
+      "scheme": "doi",
+      "relation": "references"
+    }
+  ]
+}

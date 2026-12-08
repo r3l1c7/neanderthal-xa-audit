@@ -74,7 +74,9 @@ def verify_empirical(report):
     require(len(ratios) == 84, "Expected 84 empirical estimates")
 
     cutoffs = {"0.05 cM": "genetic", "50 kb": "physical"}
-    printed = list(table_rows(report, cutoffs))
+    density_table = next(section for section in report.split("\n\n")
+                         if section.startswith("| Cutoff | Fossil | Full restoration |"))
+    printed = list(table_rows(density_table, cutoffs))
     expected = [(label, fossil) for label in cutoffs for fossil in FOSSILS]
     require([tuple(r[:2]) for r in printed] == expected, "Empirical table rows")
     for label, fossil, *cells in printed:
