@@ -1,0 +1,30 @@
+{
+  "controls": [
+    {
+      "chrom": "22",
+      "specimen": "Altai",
+      "unchanged_tracts": 2359,
+      "normalized_sha256": "4f1c683f4562d1b6d5c3174a90d733e21610d966e51e939729e01fc8c0a26464"
+    },
+    {
+      "chrom": "22",
+      "specimen": "Chagyrskaya",
+      "unchanged_tracts": 2692,
+      "normalized_sha256": "cdd5730b00d856c0eb2ff6c5af589a439829aaa0cd4a1fe870837f041497c59f"
+    },
+    {
+      "chrom": "22",
+      "specimen": "Vindija",
+      "unchanged_tracts": 2646,
+      "normalized_sha256": "1fe35354d708b70e9cf75a97ee871dd68634efe5d1271c37e34485386c8c359b"
+    },
+    {
+      "chrom": "X",
+      "specimen": "Altai",
+      "unchanged_tracts": 8552,
+      "normalized_sha256": "5fd43b5d50f9376027eb3819e2f1b32622c664d05b05423ac73ff957998a567e"
+    }
+  ],
+  "synthetic_merge": "9 unchanged rows plus 3 insertions, all genotypes and sorted positions verified",
+  "bed_boundaries_tested": 8
+}

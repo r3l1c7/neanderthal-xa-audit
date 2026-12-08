@@ -1,0 +1,7 @@
+mask	group	sets	point_joint_cell_feasible	point_unique_all_three_can_be_at_most_1	point_unique_all_three_can_be_at_most_2	point_excess_all_three_can_be_at_most_1	point_excess_all_three_can_be_at_most_2	rounded_joint_cell_feasible	rounded_unique_all_three_can_be_at_most_1	rounded_unique_all_three_can_be_at_most_2	rounded_excess_all_three_can_be_at_most_1	rounded_excess_all_three_can_be_at_most_2
+exclude_merged_ge50kb	all_312	312	70	0	2	0	0	73	0	2	0	0
+exclude_merged_ge50kb	joint_floor_pass_this_mask	75	70	0	2	0	0	73	0	2	0	0
+exclude_merged_ge50kb	original_75	75	70	0	2	0	0	73	0	2	0	0
+exclude_all_BED	all_312	312	67	0	2	0	0	74	0	2	0	0
+exclude_all_BED	joint_floor_pass_this_mask	76	67	0	2	0	0	74	0	2	0	0
+exclude_all_BED	original_75	75	66	0	2	0	0	71	0	2	0	0

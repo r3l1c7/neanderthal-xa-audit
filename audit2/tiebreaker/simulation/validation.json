@@ -1,0 +1,24 @@
+{
+  "unique_block_replicates": 1152,
+  "rows": 55296,
+  "archived_seed_arm_checks": 6144,
+  "resampled_physical_windows_per_group": 48,
+  "replicates_each": 8,
+  "bootstrap_draws": 4000,
+  "bootstrap_seed": 619833,
+  "msprime": "1.4.4",
+  "tskit": "1.0.3",
+  "numpy": "2.4.6",
+  "pandas": "2.3.3",
+  "python": "3.11.15",
+  "IBDmix_commit": "6a9d4bc67dcaf602e65cac0fa6191e1e7a1291ef",
+  "source_sha256": {
+    "followup/neutral_beagle.py": "86e04b18d251423a79803f153d797b2136428de48b5a5b13c66119082a1632e6",
+    "neutral/simulate_wgs.py": "6d315bed112f974f1ab666dc50f87ec75ee2304ed62bcc1061745e69018e329c",
+    "neutral/blocks.tsv": "590cef1b78fb607510ae3c90170c3fd81e61a15e5757ecc2b2e6f80fd3882fd4",
+    "followup/omni-joint823-8/block-results.tar.gz": "bca2e53601d09a40898616e29819cd3e35899c956b4be775888c32d62f34bddc",
+    "genomes/build/src/ibdmix": "1e164af7d1c56efc75a7dfe1836d5622e8ff6c66708780263b67fbb35280fb60",
+    "genomes/build/src/gt_lods": "f8faa9b81d559eda174da8193747f86c20523a85e4cf574f67453e9d3bd30932"
+  },
+  "rows_sha256": "fb300c562aee8655b8839f809b4546f25a4c90adabddb3a45286fc3d79c1d361"
+}

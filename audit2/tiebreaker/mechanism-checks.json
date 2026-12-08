@@ -1,0 +1,38 @@
+{
+  "reference_catalog": [
+    {
+      "chrom": "22",
+      "window_start0": 20000000,
+      "window_end0": 21000000,
+      "catalog_positions": 21418,
+      "testable_unique_biallelic": 21405,
+      "all_258_hom_ref": 13432,
+      "all_258_hom_alt": 49,
+      "polymorphic_258": 7924
+    },
+    {
+      "chrom": "X",
+      "window_start0": 20000000,
+      "window_end0": 21000000,
+      "catalog_positions": 19500,
+      "testable_unique_biallelic": 19439,
+      "all_258_hom_ref": 12416,
+      "all_258_hom_alt": 15,
+      "polymorphic_258": 7008
+    }
+  ],
+  "lod_check": {
+    "genotypes": "73 called modern 0/0",
+    "fossil_dosages": [
+      0,
+      1,
+      2
+    ],
+    "native_observed_modern_lod": [
+      0.0,
+      0.0,
+      -1.99568
+    ],
+    "gt_lods_sha256": "f8faa9b81d559eda174da8193747f86c20523a85e4cf574f67453e9d3bd30932"
+  }
+}

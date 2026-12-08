@@ -1,0 +1,11 @@
+{
+  "checked_profiles": 276,
+  "checked_inputs": 69,
+  "selection_sha256": "9b17407d36e4a4f01ada6a4095bb01054001976bc52ac627c62dd3a67ba67c9c",
+  "merge_equivalence": {
+    "original_fixture_rows": 70000,
+    "insertable_sites": 902,
+    "arms_verified": 2,
+    "comparison": "byte-for-byte against archived restoration merge, including before- and after-range and 8 MiB chunk edges"
+  }
+}

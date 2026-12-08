@@ -1,0 +1,31 @@
+{
+  "chromosomes": 23,
+  "specimens": 3,
+  "verified_products": 69,
+  "totals": {
+    "Altai": {
+      "ancestral_reference_high_confidence": 2064250,
+      "both_masks_pass": 839070,
+      "both_masks_hom_alt": 674888,
+      "both_masks_het": 164182,
+      "both_masks_transversion": 296514,
+      "both_masks_reverse": 337
+    },
+    "Chagyrskaya": {
+      "ancestral_reference_high_confidence": 1228373,
+      "both_masks_pass": 840961,
+      "both_masks_hom_alt": 701969,
+      "both_masks_het": 138992,
+      "both_masks_transversion": 297775,
+      "both_masks_reverse": 294
+    },
+    "Vindija": {
+      "ancestral_reference_high_confidence": 1272166,
+      "both_masks_pass": 874609,
+      "both_masks_hom_alt": 707169,
+      "both_masks_het": 167440,
+      "both_masks_transversion": 310380,
+      "both_masks_reverse": 330
+    }
+  }
+}

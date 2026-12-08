@@ -1,0 +1,18 @@
+{
+  "chromosomes": 23,
+  "samples": 73,
+  "joint_rows_sampled": 1071148,
+  "joint_person_sites": 78193804,
+  "per_person_counts": {
+    "DRAGEN_ref_NYGC_ref": 73475821,
+    "DRAGEN_ref_NYGC_alt": 20400,
+    "DRAGEN_ref_NYGC_missing": 210046,
+    "DRAGEN_excluded_NYGC_ref": 337689,
+    "DRAGEN_excluded_NYGC_alt": 3215975,
+    "DRAGEN_excluded_NYGC_missing": 933873
+  },
+  "all_73_DRAGEN_ref": 773477,
+  "all_73_original_joint_ref": 766245,
+  "any_original_joint_alt": 661,
+  "some_original_joint_missing_no_alternate": 6571
+}

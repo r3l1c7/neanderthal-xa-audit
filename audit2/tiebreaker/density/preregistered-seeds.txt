@@ -1,0 +1,2 @@
+Primary seed 2026120701. Replicate seeds 2026120702 and 2026120703. Sample without replacement. Primary control matches each fossil and chromosome, 10 Mb physical bin, and fossil genotype dosage where available. All seeds set before source inspection.
+Additional exact-total, whole-genome count-only draw. Seed 2026120704. Uniformly sample the full added-row pool per fossil without replacement to the fossil's genome-wide TV count, without matching chromosome, bin or dosage. This seed was set before loading any source pool into analysis and before inspecting any drawn outcomes.

@@ -1,0 +1,35 @@
+{
+  "inputs_verified": 69,
+  "randomized_arms_verified": 276,
+  "draws_per_fossil": 4,
+  "total_randomized_tract_rows": 2948313,
+  "native_cross_checks": [
+    {
+      "chrom": "22",
+      "specimen": "Altai",
+      "arm": "transversions",
+      "matching_tracts": 2243
+    },
+    {
+      "chrom": "22",
+      "specimen": "Altai",
+      "arm": "restored",
+      "matching_tracts": 2007
+    },
+    {
+      "chrom": "X",
+      "specimen": "Altai",
+      "arm": "transversions",
+      "matching_tracts": 7675
+    },
+    {
+      "chrom": "X",
+      "specimen": "Altai",
+      "arm": "restored",
+      "matching_tracts": 6481
+    }
+  ],
+  "ratios_sha256": "815dc35e9f39437b6710dee1b1da655e03d313e4c0881c0130c2f74b557c32ed",
+  "contrasts_sha256": "b95c00e1709a0fee6094273cfa59c9f31c713aeec2f2fbde7035fc2cc7da72c9",
+  "blocks_sha256": "39ca008deb2e05299d1ef6f071235c99a299e30113e345e0dc9cb157c3536ba8"
+}

@@ -1,0 +1,59 @@
+{
+  "seeds": {
+    "local1": 2026120701,
+    "local2": 2026120702,
+    "local3": 2026120703,
+    "global1": 2026120704
+  },
+  "numpy": "1.26.4",
+  "generator": "PCG64; NumPy Generator.choice without replacement; SeedSequence [seed, zero-based specimen index, one-based chromosome index] for local and [seed,specimen index] for global; conventional numeric chromosome order with X last.",
+  "thresholds": [
+    "-d",
+    "4",
+    "-m",
+    "1",
+    "-a",
+    "0.01",
+    "-e",
+    "0.0025",
+    "-c",
+    "2"
+  ],
+  "exe_sha256": "afb2aea1f6e218e6bd31a8c9d487733869d487d843207acbaf9607be365f1f9e",
+  "map_sha256": "8e88141345844571bc63efac6c043ee29e8ca41f26087dc51b7f1918943a077b",
+  "prior_windows_sha256": "331e9e72cccbd359966c6668b76daedf8bd720bb3a9a6b55dff9cc6193e2dc20",
+  "prior_ratios_sha256": "f9e1bf74401e14bb0e78cea7dd795528e5948c2eba2d5aba99e968ec8524d32d",
+  "inputs_sha256": "1a17a88f2be9756b7a5c9f2cf6252a448a2d5e075c9763123de0d69f5f724b84",
+  "strata_sha256": "3bf2bc505aee28b3e3fe5e52bd45d9dcaa52ba826c91297a2548f1e5678e4b0b",
+  "samples": "W01-W73 from archived GT header",
+  "chromosomes": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "X"
+  ],
+  "specimens": [
+    "Altai",
+    "Chagyrskaya",
+    "Vindija"
+  ]
+}
