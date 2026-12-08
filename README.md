@@ -92,6 +92,8 @@ The discriminating comparison would use the **same eligible WGS women** at depos
 
 ## Data and verification
 
+The archived report, analysis code and measurements are available in [Zenodo v1.0.0](https://doi.org/10.5281/zenodo.24961536) and the [GitHub release](https://github.com/r3l1c7/neanderthal-xa-audit/releases/tag/v1.0.0).
+
 - **Density controls:** [genome-wide ratios](audit2/tiebreaker/density/ratios.tsv), [paired differences](audit2/tiebreaker/density/paired-contrasts.tsv), [matching strata](audit2/tiebreaker/density/matching-strata.tsv) and [10 Mb window counts](audit2/tiebreaker/density/coverage-windows.tsv.gz).
 - **Initial restoration and known truth:** [paired empirical ratios](audit2/tiebreaker/restoration/paired-ratios.tsv), [clipped estimates](audit2/tiebreaker/restoration/mask-clipped-ratios.tsv), [simulation results](audit2/tiebreaker/simulation/results.md) and [native single-site scores](audit2/tiebreaker/native-mechanism-lods.tsv).
 - **Additional checks:** [SGDP site contrast](audit2/followup/site-selection-contrasts.tsv), [model and code checks](audit2/publication/secondary-evidence.txt), and [annotation overlap certificates](audit2/annotations/strict-overlap-certificates.tsv).
